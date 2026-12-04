@@ -9,7 +9,44 @@
 
 \begin{document}
 	\maketitle
-	\section{Aufgabe 1: Datenhaltung \& -aufbereitung} \section{Aufgabe 2: Versionierung mit Git}
+	\section{Datenhaltung \& -aufbereitung}
+		\subsection{Datenverarbeitung}
+			\begin{enumerate}
+    			\item In den gegebenen Daten für Gruppe~22 geht es um die Station
+				\glqq\texttt{Fulton St \& Clermont Ave}\grqq{}, für die es für jeden Tag im Jahr 2023
+				genau einen Eintrag gibt, der über die Spalte \glqq\texttt{date}\grqq{}
+				zugeordnet wird.
+				Dazu gibt es die Spalte \glqq\texttt{day\_of\_year}\grqq{}, welche die Tage
+				von 1--365 durchnummeriert, sowie die Spalte
+				\glqq\texttt{day\_of\_week}\grqq{}, die die Tage von 1--7 basierend auf den
+				sieben Wochentagen nummeriert.
+				Die Spalte \glqq\texttt{month\_of\_year}\grqq{} nummeriert die Monate von
+				1--12 durch.
+				Die Spalte \glqq\texttt{precipitation}\grqq{} zeigt den Niederschlag an,
+				die Spalte \glqq\texttt{windspeed}\grqq{} die Windgeschwindigkeit am
+				jeweiligen Tag.
+				Die Spalte \glqq\texttt{min\_temperature}\grqq{} zeigt die niedrigste
+				Temperatur des Tages in Fahrenheit an, die Spalte
+				\glqq\texttt{max\_temperature}\grqq{} die höchste Temperatur des Tages in
+				Fahrenheit.
+				Die Spalte \glqq\texttt{count}\grqq{} zeigt wahrscheinlich die Anzahl der am
+				Tag ausgeliehenen Fahrräder an.
+
+				\item Die Daten wurden in Microsoft Excel importiert.
+				Da Excel eine Semikolon-Trennung erwartet, wurden sämtliche Daten in
+				Spalte A eingetragen.
+				Um dies zu ändern, wurde Spalte A markiert und über \glqq Data\grqq{},
+				\glqq Text to Columns\grqq{} (\texttt{Alt + A}, \texttt{Alt + E}) ausgewählt.
+				Dort wurde von \glqq Fixed width\grqq{} auf \glqq Delimited\grqq{} gewechselt
+				und auf \glqq Next\grqq{} geklickt.
+				Anschließend wurde \glqq Comma\grqq{} angewählt, \glqq Tab\grqq{} abgewählt,
+				erneut \glqq Next\grqq{} geklickt und abschließend \glqq Finish\grqq{}
+				gewählt.
+
+				\item
+			\end{enumerate}
+		\subsection{Datenhaltung}
+	\section{Versionierung mit Git}
 	\subsection{}
 	Kurzer Hash des Ersten Commits: b9886c4
 	
