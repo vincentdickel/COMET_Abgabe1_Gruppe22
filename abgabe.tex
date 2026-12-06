@@ -43,9 +43,19 @@
 				erneut \glqq Next\grqq{} geklickt und abschließend \glqq Finish\grqq{}
 				gewählt.
 
-				\item 
+				\item In Spalte \texttt{M8022} schreibe \texttt{Max(J7658:J8022)} um die höchste mittlere Temperatur zu erhalten, das ergibt \texttt{83}. 
+				Um die Temperatur in Celsius umzurechnen brauchen wir die Formel $\mathrm{^\circ C} = (\mathrm{^\circ F} - 32) / 1{,}8$ 
+				deshalb schreiben wir in Spalte \texttt{N8022} die Formel \texttt{=(M8022-32)/1,8}
+				um die höchste mittlere Temperatur in Celsius zu erhalten, diese entspricht \texttt{28,3}.
 			\end{enumerate}
+
 		\subsection{Datenhaltung}
+			\begin{enumerate}
+				\item SQLite ist ein kostenloses, serverloses und eingebettetes Datenbankmanagementsystem. Es nutzt normale Dateien für die Speicherung wobei eine Datenbank immer einer Datei entspricht.
+				die möglichen Datentypen bei der Definition von Tabellen sind \texttt{NULL}, \texttt{INTEGER}, \texttt{REAL}, \texttt{TEXT} und \texttt{BLOB}.
+				  
+				\item 	 
+			\end{enumerate}
 	\section{Versionierung mit Git}
 	\subsection{}
 	Kurzer Hash des Ersten Commits: b9886c4
