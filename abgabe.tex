@@ -2,6 +2,7 @@
 \usepackage[ngerman]{babel}
 \usepackage{graphicx}
 \usepackage{csquotes}
+\usepackage{seqsplit}
 
 \title{Abgabe 1 für 310046 Computergestützte Methoden}
 \author{Gruppe 22: Robert Prautzsch, Roman Schröder, Vincent Dickel}
@@ -58,10 +59,13 @@
 			\end{enumerate}
 	\section{Versionierung mit Git}
 	\begin{enumerate}
-		\item Kurzer Hash des Ersten Commits: b9886c4 
+		\item Kurzer Hash des ersten Commits: \texttt{b9886c4} 
 		
-		Hash des Ersten Commits in langform: b9886c43838bb9c45d7736276657d78f9b4823d4
-		\item mit \texttt{git pull} wird die aktuelle Version des Repositories heruntergeladen.
+		Hash des ersten Commits in Langform: \texttt{\seqsplit{b9886c43838bb9c45d7736276657d78f9b4823d4}}
+		\item Wir haben zunächst Git jeweils lokal installiert und eingerichtet. Mit \texttt{mkdir} wurde ein Ordner für das Projekt erstellt. In diesem Ordner wurde mit \texttt{git init} ein lokales Git-Repository angelegt und die LATEX Datei mittels \texttt{git add} und \texttt{git commit} hinterlegt. Anschließend wurde das lokale Repository mit einem GitHub-Repository verbunden (\texttt{git remote add origin \seqsplit{https://github.com/vincentdickel/COMET\_Abgabe1\_Gruppe22.git}}) und die Datei dort mit \texttt{git push -u origin main} hochgeladen.
+		
+		Alle Gruppenmitglieder wurden im GitHub-Repository als Collaborators aufgenommen, sodass im weiteren Verlauf folgende Vorgehensweise genutzt wurde:
+		Mit \texttt{git pull} wird die aktuelle Version des Repositories heruntergeladen.
 		Dann die Datei bearbeiten. Wenn die Bearbeitung abgeschlossen ist mit \texttt{git add abgabe.tex} die Datei zum Commit vormerken.
 		Mit \texttt{git commit -m "Kommentar was geändert wurde"} wird die bearbeitete Datei dann committet und mit \texttt{git push} auf das Repository hochgeladen.
 		\item   Hash des Commits mit dem Probesatz: df84fc3
