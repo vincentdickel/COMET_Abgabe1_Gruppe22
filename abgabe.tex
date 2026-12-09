@@ -69,30 +69,30 @@
     wobei Dateipfad als Platzhalter fungiert. Im nächsten Schritt ging es an das Erstellen unserer drei Tabellen, die wir vorher definiert haben. Dazu war das der folgende Code, um den DDL-Teil abzuschließen:
     \begin{verbatim}
     Create Table Stationen(
-    (x1...> "group" Integer Primary Key,
-    (x1...> Station Text
-    (x1...> );
+    "group" Integer Primary Key,
+    Station Text
+    );
 
     Create Table Tagesdaten(
-    (x1...> date Text Primary Key,
-    (x1...> day_of_year Integer,
-    (x1...> day_of_week Integer,
-    (x1...> month_of_year Integer,
-    (x1...> precipitation Real,
-    (x1...> windspeed Real,
-    (x1...> min_temperature Integer,
-    (x1...> average_temperature Integer,
-    (x1...> max_temperature Integer
-    (x1...> );
+    date Text Primary Key,
+    day_of_year Integer,
+    day_of_week Integer,
+    month_of_year Integer,
+    precipitation Real,
+    windspeed Real,
+    min_temperature Integer,
+    average_temperature Integer,
+    max_temperature Integer
+    );
 
     Create Table AnzahlVerleihe(
-    (x1...> "group" Integer,
-    (x1...> date Text,
-    (x1...> count Integer,
-    (x1...> Primary Key ("group",date),
-    (x1...> Foreign Key ("group") References Stationen ("group"),
-    (x1...> Foreign Key (date) References Tagesdaten (date)
-    (x1...> );
+    "group" Integer,
+    date Text,
+    count Integer,
+    Primary Key ("group",date),
+    Foreign Key ("group") References Stationen ("group"),
+    Foreign Key (date) References Tagesdaten (date)
+    );
     \end{verbatim}
     \item Wir haben durch Kopieren der relevanten Daten unsere 3 passenden CSV-Dateien erstellt, um sie zu importieren. Zunächst musste jedoch das Trennzeichen was SQLite für den Import benötigt festgelegt werden, welches wir so geändert haben:
     \begin{verbatim}
@@ -146,7 +146,8 @@
 	\end{enumerate}
 	
 	\section{KI-Nutzung}
-	\begin{enumerate}
-	Github Copilot welcher die Beschreibung für die Commits geliefert hat.
-	\end{enumerate}	 
+	\begin{itemize}
+		\item GitHub Copilot welcher die Beschreibung für die Commits geliefert hat.
+	\end{itemize}
+	 
 \end{document}
