@@ -3,6 +3,8 @@
 \usepackage{graphicx}
 \usepackage{csquotes}
 \usepackage{seqsplit}
+\usepackage{hyperref}
+\usepackage{xurl}
 
 \title{Abgabe 1 für 310046 Computergestützte Methoden}
 \author{Gruppe 22: \\Robert Prautzsch 4410824, \\Roman Schröder 4287536, \\ Vincent Dickel 3216356}
@@ -122,7 +124,7 @@
 		\item Kurzer Hash des ersten Commits: \texttt{b9886c4} 
 		
 		Hash des ersten Commits in Langform: \texttt{\seqsplit{b9886c43838bb9c45d7736276657d78f9b4823d4}}
-		\item Wir haben zunächst Git jeweils lokal installiert und eingerichtet. Mit \texttt{mkdir} wurde ein Ordner für das Projekt erstellt. In diesem Ordner wurde mit \texttt{git init} ein lokales Git-Repository angelegt und die LATEX Datei mittels \texttt{git add} und \texttt{git commit} hinterlegt. Anschließend wurde das lokale Repository mit einem GitHub-Repository verbunden (\texttt{git remote add origin \seqsplit{https://github.com/vincentdickel/COMET\_Abgabe1\_Gruppe22.git}}) und die Datei dort mit \texttt{git push -u origin main} hochgeladen.
+		\item Wir haben zunächst Git jeweils lokal installiert und eingerichtet. Mit \texttt{mkdir} wurde ein Ordner für das Projekt erstellt. In diesem Ordner wurde mit \texttt{git init} ein lokales Git-Repository angelegt und die LATEX Datei mittels \texttt{git add} und \texttt{git commit} hinterlegt. Anschließend wurde das lokale Repository mit einem GitHub-Repository verbunden (\texttt{git remote add origin} \url{https://github.com/vincentdickel/COMET_Abgabe1_Gruppe22.git}) und die Datei dort mit \texttt{git push -u origin main} hochgeladen.
 		
 		Alle Gruppenmitglieder wurden im GitHub-Repository als Collaborators aufgenommen, sodass im weiteren Verlauf folgende Vorgehensweise genutzt wurde:
 		Mit \texttt{git pull} wird die aktuelle Version des Repositories heruntergeladen.
